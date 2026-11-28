@@ -1,0 +1,13 @@
+node_modules
+dist
+.vercel
+.tanstack
+.grok
+artifacts
+attachments
+screenshots
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store

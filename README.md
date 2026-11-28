@@ -56,7 +56,7 @@ The app uses a local database (PGLite). Data stays on the machine that runs it.
 - Real university login
 - Shared database with the official site
 - Editing a class from the attendance dashboard
-- Connecting this feature into the existing Laravel ILC-Web codebase
+
 
 ## For the web team
 
